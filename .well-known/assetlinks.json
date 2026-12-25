@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.eduardob999.nexo",
+    "sha256_cert_fingerprints": ["02:7F:5E:6D:9F:20:99:1D:91:D0:A2:CF:52:41:05:77:B1:6D:57:D3:FC:A6:94:F8:9B:89:C2:9F:31:0A:15:53"]
+  }
+}]
